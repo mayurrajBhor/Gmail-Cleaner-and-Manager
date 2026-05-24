@@ -1,0 +1,19 @@
+{
+  "name": "gmail-cleaner-ai-summarizer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Full-stack Gmail cleaner and AI summarizer with policy-driven auto-cleaning.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace server && npm run build --workspace client",
+    "start": "npm run start --workspace server",
+    "typecheck": "npm run typecheck --workspace server && npm run typecheck --workspace client"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
